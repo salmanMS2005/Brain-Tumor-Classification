@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+archive.zip
+brain_tumor_dataset/
+augmented_data/
+*.h5
